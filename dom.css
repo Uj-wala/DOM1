@@ -1,0 +1,28 @@
+/* font-family is used to set the style of the font for the wepage */
+
+body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+    }
+
+    /*Sets the container width to 400 pixels*/
+    /* Aligns all content inside the container to the center. */
+    .container {
+        width: 400px;
+        margin: 50px auto;
+        text-align: center;
+    }
+    input {
+        /*padding is used for the space in between the input box */
+        padding: 8px;
+        width: 70%;
+    }
+    button {
+        padding: 8px 12px;
+        /* changes cursor to hand when hovering*/
+        cursor: pointer;
+    }
+    li {
+        margin: 10px 0;
+        cursor: pointer;
+    }
